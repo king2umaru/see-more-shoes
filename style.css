@@ -1,0 +1,178 @@
+body {
+  margin: 0px;
+  background-color: #0d0d0d;
+}
+
+/**************************nav bar section******************************/
+.navbar {
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+}
+
+h1 {
+  text-align: center;
+  padding-bottom: 100px;
+  padding-top: 100px;
+}
+.shop-section {
+  padding: 60px 0;
+}
+
+.product-card {
+  border: none;
+  transition: all 0.3s ease;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.product-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.product-price {
+  color: #d4af37; /* luxury gold tone */
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.btn-buy {
+  background-color: #000;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  background-color: #d4af37;
+  color: #000;
+}
+.brand-logo {
+  height: 100px;
+  width: 150px;
+}
+.nick-shoes {
+  height: 50px;
+  width: 50px;
+}
+/* section 5****************************** */
+.section-five {
+  background-color: #111111; /* Deep black for luxury feel */
+  color: #e5e5e5;
+  letter-spacing: 0.5px;
+}
+
+.section-five h5 {
+  color: #d4af37; /* Gold accent */
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin: 4px 0;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #d4af37;
+  transform: translateX(5px);
+}
+
+.section-five p {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.section-five hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.link {
+  color: white;
+}
+
+:root {
+  --gold: #d4af37;
+  --bg-dark: #0d0d0d;
+}
+.monve-slider {
+  width: 90%; /* controls width on all screens */
+  max-width: 550px; /* max size on big screens */
+  height: 500px; /* your image box height */
+  margin: 50px auto; /* centers it horizontally */
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.monve-slides {
+  display: flex;
+  width: calc(500px * 10); /* 10 images * width */
+  animation: slide 25s linear infinite;
+}
+
+.monve-slides img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 20px;
+}
+
+/* Smooth infinite slide animation */
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-5000px);
+  } /* 10 images * 500px */
+}
+
+/* Pause on hover */
+.monve-slider:hover .monve-slides {
+  animation-play-state: paused;
+}
+
+/* Responsive Fix for Small Screens */
+@media (max-width: 768px) {
+  .monve-slider {
+    width: 90%;
+    height: 300px;
+  }
+
+  .monve-slides img {
+    width: 300px;
+    height: 300px;
+  }
+
+  @keyframes slide {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-3000px);
+    } /* 10 images * 300px */
+  }
+}
